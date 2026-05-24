@@ -1,0 +1,14 @@
+{
+  "name": "@interestingcar/devkey-vault",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "devkey": "./index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.3",
+    "clipboardy": "^4.0.0",
+    "enquirer": "^2.4.1"
+  }
+}
+
